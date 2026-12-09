@@ -79,18 +79,18 @@
     "@ilpachi/use-alova": "^2.1.2",
     "@quasar/extras": "^2.0.1",
     "@quasar/vite-plugin": "^2.0.2",
-    "@types/node": "^22.0.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@types/node": "^22.20.7",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/language-core": "~2.2.12",
-    "quasar": "^2.35.6",
+    "quasar": "^2.36.0",
     "sass-embedded": "^1.108.2",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-css-injected-by-js": "^5.0.3",
     "vite-plugin-dts": "^5.1.2",
-    "vitest": "^5.1.1",
-    "vue": "^3.5.46",
-    "vue-i18n": "^11.4.23",
-    "vue-tsc": "^3.3.14"
+    "vitest": "^5.1.2",
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.4.25",
+    "vue-tsc": "^3.4.0"
   }
 }
